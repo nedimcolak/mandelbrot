@@ -1,0 +1,30 @@
+{
+  "name": "mandelbrot-visualizer",
+  "version": "1.0.0",
+  "description": "3D Mandelbrot set visualizer using Three.js",
+  "main": "src/main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "mandelbrot",
+    "fractal",
+    "three.js",
+    "webgl",
+    "visualization"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^4.0.4",
+    "svelte": "^5.39.8",
+    "vite": "^5.0.0"
+  },
+  "dependencies": {
+    "three": "^0.160.0",
+    "tone": "^15.1.22"
+  }
+}
